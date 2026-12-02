@@ -1,7 +1,9 @@
 {
+  "redirects": [
+    { "source": "/school", "destination": "https://berlimdigital.com.br/", "permanent": true },
+    { "source": "/school/:path*", "destination": "https://berlimdigital.com.br/:path*", "permanent": true }
+  ],
   "rewrites": [
-    { "source": "/school", "destination": "https://berlim-school.vercel.app/school" },
-    { "source": "/school/:path*", "destination": "https://berlim-school.vercel.app/school/:path*" },
     { "source": "/(.*)", "destination": "/index.html" }
   ]
 }

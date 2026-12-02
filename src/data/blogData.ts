@@ -1,6 +1,10 @@
 import geoSeoImg from '../assets/news/geo_seo_ai.png';
 import mensuracaoImg from '../assets/news/mensuracao_marketing.png';
 import martechRoiImg from '../assets/news/martech_roi.png';
+import blogEstatisticaComputacionalImg from '../assets/news/blog_estatistica_computacional.jpg';
+import blogAnaliseDeDadosImg from '../assets/news/blog_analise_de_dados.jpg';
+import blogUxGuiaImg from '../assets/news/blog_ux_guia.jpg';
+import blogProducaoDeConteudoImg from '../assets/news/blog_producao_de_conteudo.jpg';
 
 export interface FAQItem {
   question: string;
@@ -149,5 +153,106 @@ export const blogPosts: BlogPost[] = [
         answer: 'O teste mais direto é verificar se, nos últimos meses, essa ferramenta melhorou de forma mensurável alguma decisão de negócio específica. Se a resposta não existe ou é vaga, a ferramenta provavelmente está gerando despesa, não alavancagem.'
       }
     ]
+  },
+  // Migrado do blog antigo da escola (berlimdigital.com.br/blog/?p=63).
+  {
+    id: "estatistica-computacional-decisoes-com-dados",
+    slug: "/blog/estatistica-computacional-decisoes-com-dados",
+    category: "Dados",
+    title: "Estatística Computacional: Como a análise estatística ajuda empresas a tomar decisões estratégicas com base em dados confiáveis?",
+    metaTitle: "Estatística Computacional: Como a análise estatística ajuda empresas a tomar decisões estratégicas com base em dados confiáveis?",
+    metaDescription: "No cenário atual, impulsionado pela crescente digitalização e pela explosão de dados, a Estatística Computacional emergiu como uma disciplina vital para…",
+    primaryKeyword: "estatística computacional",
+    secondaryKeywords: ["análise estatística","análise de dados","tomada de decisão","dados confiáveis"],
+    summary: "No cenário atual, impulsionado pela crescente digitalização e pela explosão de dados, a Estatística Computacional emergiu como uma disciplina vital para empresas e organizações em todo o mundo. A capacidade de analisar e interpretar dados complexos tornou-se uma habilidade essencial para impulsionar a tomada de decisões informadas e estratégicas.",
+    author: "Equipe Berlim Digital",
+    date: "29 de Abril, 2024",
+    readTime: "3 min de leitura",
+    imageUrl: blogEstatisticaComputacionalImg,
+    fullContent: [
+      "A análise estatística fornece às empresas uma maneira sistemática e objetiva de interpretar dados relevantes para suas operações. Ao examinar dados históricos e atuais, a análise estatística pode identificar padrões, tendências e correlações significativas. Esses insights ajudam as empresas a entender o desempenho passado, avaliar o ambiente atual e antecipar cenários futuros.\n\nCom base nessas informações, as empresas podem tomar decisões informadas e estratégicas em diversas áreas, como marketing, operações, finanças e desenvolvimento de produtos. Por exemplo, a análise estatística pode ajudar a identificar os segmentos de mercado mais lucrativos, otimizar a alocação de recursos, prever a demanda do cliente e avaliar o desempenho de campanhas de marketing.\n\nEm resumo, a análise estatística capacita as empresas a tomar decisões com base em dados confiáveis, reduzindo a incerteza e aumentando a probabilidade de sucesso em suas iniciativas estratégicas.",
+      "De que maneira a estatística computacional permite identificar padrões e prever tendências de mercado?\nA estatística computacional utiliza métodos e técnicas avançadas para analisar grandes volumes de dados e identificar padrões significativos. Por meio da análise de séries temporais, regressão, análise de cluster e outras técnicas estatísticas, é possível identificar tendências emergentes e padrões ocultos nos dados.\n\nEssa capacidade de identificar tendências e padrões permite às empresas antecipar mudanças no mercado e tomar medidas proativas para capitalizar oportunidades ou mitigar riscos. Por exemplo, ao analisar dados de vendas ao longo do tempo, a estatística computacional pode identificar sazonalidades, ciclos de negócios e mudanças nas preferências dos consumidores.\n\nAlém disso, a estatística computacional também pode ser usada para prever tendências futuras com base em modelos estatísticos e algoritmos de aprendizado de máquina. Essas previsões fornecem às empresas insights valiosos para orientar suas estratégias de negócios e tomar decisões informadas sobre investimentos, lançamentos de produtos e expansão de mercado.\n\nEm suma, a estatística computacional é uma ferramenta poderosa para identificar padrões e prever tendências de mercado, permitindo que as empresas se mantenham competitivas em um ambiente empresarial em constante mudança.",
+      "A Revolução da Estatística no Mercado Atual e sua importância em Diversas Áreas\nA estatística computacional desempenha um papel fundamental em uma variedade de campos, incluindo ciências naturais, ciências sociais, economia, saúde, tecnologia e muito mais. Desde a previsão de tendências de mercado até a análise de experimentos científicos, a estatística fornece insights valiosos que ajudam a entender padrões, identificar oportunidades e solucionar problemas complexos.",
+      "O Crescente Interesse e Demanda por Profissionais em Estatística\nCom o aumento da complexidade dos dados disponíveis, a demanda por profissionais qualificados em estatística computacional nunca foi tão alta. Empresas de todos os setores estão buscando especialistas capazes de traduzir dados em informações acionáveis ​​e estratégias eficazes. Além disso, o avanço da inteligência artificial e da análise de big data está impulsionando ainda mais a necessidade de habilidades em estatística computacional.\n\nO curso “Estatística Computacional e Google Sheets” oferece uma introdução abrangente à estatística e sua aplicação prática utilizando a poderosa ferramenta Google Sheets. Começando com conceitos básicos de estatística, você aprenderá sobre variáveis, medidas de tendência central e dispersão, além de aprofundar-se na probabilidade. A parte de estatística computacional aborda a importação e limpeza de dados, permitindo que se realize análises descritivas detalhadas.\nO Google Sheets será sua plataforma principal, com foco em funções gerais, funções estatísticas avançadas e criação de tabelas dinâmicas e gráficos impressionantes. Também será desenvolvidas habilidades em manipulação de dados e o aluno terá a oportunidade de aplicar seus conhecimentos em um projeto prático de análise de dados.\n\nQuer saber mais como esse curso pode te ajudar? Fala com a gente AQUI"
+    ],
+    faqs: []
+  },
+  // Migrado do blog antigo da escola (berlimdigital.com.br/blog/?p=60).
+  {
+    id: "analise-de-dados-segmentos-do-mercado",
+    slug: "/blog/analise-de-dados-segmentos-do-mercado",
+    category: "Dados",
+    title: "Como a Análise de Dados está influenciando vários segmentos do mercado",
+    metaTitle: "Como a Análise de Dados está influenciando vários segmentos do mercado",
+    metaDescription: "Nos bastidores do mundo digital, a análise de dados emergiu como uma ferramenta essencial para impulsionar o sucesso de empresas e organizações em todos os…",
+    primaryKeyword: "análise de dados",
+    secondaryKeywords: ["carreira em dados","mercado de dados","decisão baseada em dados"],
+    summary: "Nos bastidores do mundo digital, a análise de dados emergiu como uma ferramenta essencial para impulsionar o sucesso de empresas e organizações em todos os setores. Neste artigo, exploraremos o cenário atual da análise de dados, desde sua demanda crescente no mercado até seu impacto transformador em diversos segmentos.",
+    author: "Equipe Berlim Digital",
+    date: "29 de Abril, 2024",
+    readTime: "2 min de leitura",
+    imageUrl: blogAnaliseDeDadosImg,
+    fullContent: [
+      "Por que a Análise de Dados é essencial na Era Digital?\n1. Tomada de Decisão Baseada em Dados: a análise de dados ajuda as empresas a tomar decisões mais informadas e estratégicas\n2. Personalização e Segmentação: a análise de dados permite a personalização de experiências e a segmentação de públicos-alvo\n3. Previsão de Tendências: a análise de dados auxilia na identificação de padrões e na previsão de tendências de mercado",
+      "Como a Análise Transforma Setores Inteiros\nCom o crescimento exponencial na geração de dados digitais, a demanda por profissionais qualificados em análise de dados nunca foi tão alta. Empresas estão percebendo o valor estratégico dos insights derivados de grandes volumes de dados, e isso se reflete na busca por talentos em análise de dados. Estudos recentes indicam que a procura por profissionais nessa área está superando a oferta, tornando-a uma das carreiras mais promissoras do momento.",
+      "Oportunidades na Análise de Dados\nA análise de dados está deixando sua marca em uma ampla gama de setores, desde o varejo e finanças até saúde e educação. Em e-commerce, por exemplo, a análise de dados é fundamental para entender o comportamento do consumidor, personalizar ofertas e prever tendências de mercado. Na área da saúde, os dados são utilizados para identificar padrões e desenvolver tratamentos mais eficazes. Em todos os segmentos, a análise de dados está transformando a maneira como as empresas tomam decisões e gerenciam suas operações.",
+      "O Mundo em Transformação pela Análise de Dados\nSe você está interessado em aproveitar as oportunidades oferecidas pela análise de dados ou deseja aprimorar suas habilidades nessa área em rápida evolução, a Berlim Digital é o seu parceiro ideal.\n\nA jornada de Analista de Dados é uma formação completa que oferece aos participantes as habilidades e ferramentas necessárias para analisar e interpretar grandes conjuntos de dados. São 4 cursos com o objetivo de preparar os alunos para se tornarem especialistas em análise de dados, um perfil altamente valorizado e requisitado no mercado de trabalho atual.\n\nDados não são um bicho de sete cabeças e a gente te ajuda a entender e traduzir eles para a sua rotina profissional."
+    ],
+    faqs: []
+  },
+  // Migrado do blog antigo da escola (berlimdigital.com.br/blog/?p=57).
+  {
+    id: "experiencia-do-usuario-ux-guia",
+    slug: "/blog/experiencia-do-usuario-ux-guia",
+    category: "UX",
+    title: "Experiência do Usuário (UX): Guia essencial para entrar nessa área",
+    metaTitle: "Experiência do Usuário (UX): Guia essencial para entrar nessa área",
+    metaDescription: "Em um mundo digital cada vez mais competitivo, a Experiência do Usuário (UX) se tornou uma das áreas mais cruciais para o sucesso de qualquer produto ou…",
+    primaryKeyword: "experiência do usuário",
+    secondaryKeywords: ["UX design","carreira em UX","UX research","usabilidade"],
+    summary: "Em um mundo digital cada vez mais competitivo, a Experiência do Usuário (UX) se tornou uma das áreas mais cruciais para o sucesso de qualquer produto ou serviço online. Desde a navegação intuitiva em um site até a facilidade de uso de um aplicativo, a UX desempenha um papel fundamental em cativar e fidelizar os usuários. Vamos explorar como essa área está impactando diversos segmentos e como você pode se especializar para se destacar nesse mercado em constante evolução.",
+    author: "Equipe Berlim Digital",
+    date: "29 de Abril, 2024",
+    readTime: "3 min de leitura",
+    imageUrl: blogUxGuiaImg,
+    fullContent: [
+      "Por que a Experiência do Usuário (UX) é essencial na Era Digital?\n1. Melhor Retenção de Usuários: Uma UX bem projetada e intuitiva aumenta a probabilidade de os usuários permanecerem em um site ou aplicativo por mais tempo.\n2. Aumento das Conversões: Uma experiência positiva do usuário pode levar a taxas de conversão mais altas, seja para vendas, inscrições ou outras ações desejadas.\n3. Fidelização de Clientes: Usuários satisfeitos são mais propensos a retornar e recomendar um produto ou serviço a outras pessoas.",
+      "Como a Especialização em UX Pode Impactar sua Carreira?\n1. Oportunidades Profissionais: O mercado de UX está em alta demanda, oferecendo uma ampla gama de oportunidades de carreira em diversas indústrias.\n2. Salários Competitivos: Profissionais especializados em UX geralmente desfrutam de salários competitivos e benefícios atrativos.\n3. Impacto Tangível: Trabalhar em UX permite que você veja diretamente como suas contribuições melhoram a experiência e a satisfação do usuário.",
+      "O Mercado de UX em Crescimento Permanente\nCom o aumento da digitalização em todos os setores, a demanda por profissionais especializados em UX nunca foi tão alta. Empresas de todos os portes estão reconhecendo a importância de investir em uma experiência de usuário excepcional para diferenciar seus produtos e serviços da concorrência. Estudos recentes indicam um crescimento contínuo na procura por profissionais de UX em todo o mundo, o que torna essa área extremamente promissora para quem busca oportunidades de carreira no universo digital.",
+      "Ux está em todo lugar\nA área de UX não se limita apenas ao design de interfaces. Ela engloba uma variedade de disciplinas, cada uma com seu próprio foco e contribuição para a experiência do usuário:\n\nUX Design: Responsável por criar interfaces intuitivas e agradáveis, garantindo que os usuários possam interagir facilmente com um produto ou serviço.\n\nUX Writing: Concentra-se na criação de textos e conteúdos que guiam e informam os usuários de forma clara e eficaz, contribuindo para uma experiência de uso mais fluida e envolvente.\n\nUX Thinking: Envolve a análise profunda do comportamento do usuário, insights de mercado e testes de usabilidade para desenvolver estratégias que atendam às necessidades e expectativas dos usuários de forma holística.",
+      "Que tal Começar Sua Jornada em UX com a Berlim Digital?\nSe você está interessado em se tornar um especialista em UX ou deseja aprimorar suas habilidades nessa área em constante crescimento, a Berlim Digital tem uma jornada de UX com cursos presenciais te esperando.\n\nA academy de UX/UI é uma formação completa voltada para pesquisa, criação e estratégia de experiências do usuário. Prepare-se para uma nova carreira com as habilidades essenciais que serão abordadas em cada módulo da nossa academy. Além disso, você terá a oportunidade de pôr em prática os conhecimentos necessários para se tornar um(a) UX/UI Designer!\nSaiba mais AQUI"
+    ],
+    faqs: []
+  },
+  // Migrado do blog antigo da escola (berlimdigital.com.br/blog/?p=53).
+  {
+    id: "producao-de-conteudo-guia-marketing-digital",
+    slug: "/blog/producao-de-conteudo-guia-marketing-digital",
+    category: "Marketing Digital",
+    title: "Produção de Conteúdo: Guia Essencial sobre o mercado de Marketing Digital",
+    metaTitle: "Produção de Conteúdo: Guia Essencial sobre o mercado de Marketing Digital",
+    metaDescription: "No mundo digital de hoje, onde a informação é a moeda mais valiosa, a produção de conteúdo se tornou um dos pilares essenciais para o sucesso de empresas e…",
+    primaryKeyword: "produção de conteúdo",
+    secondaryKeywords: ["marketing de conteúdo","marketing digital","redes sociais","criação de conteúdo"],
+    summary: "No mundo digital de hoje, onde a informação é a moeda mais valiosa, a produção de conteúdo se tornou um dos pilares essenciais para o sucesso de empresas e marcas em diversos setores. Seja para aumentar a visibilidade online, engajar audiências ou estabelecer autoridade em determinado nicho, a demanda por conteúdo de qualidade está em constante crescimento.",
+    author: "Equipe Berlim Digital",
+    date: "29 de Abril, 2024",
+    readTime: "4 min de leitura",
+    imageUrl: blogProducaoDeConteudoImg,
+    fullContent: [
+      "Por que a produção de conteúdo é essencial para o sucesso das empresas na era digital?",
+      "1. Aumento da Visibilidade Online\nProduzir conteúdo relevante e valioso é uma maneira eficaz de aumentar a visibilidade da sua empresa nos mecanismos de busca, mídias sociais e outros canais digitais. Quanto mais conteúdo você cria, mais oportunidades tem de ser encontrado pelo seu público-alvo.",
+      "2. Engajamento do Público\nO conteúdo interessante e informativo atrai e retém a atenção do seu público, construindo relacionamentos mais profundos e duradouros com os clientes em potencial. Ao fornecer conteúdo valioso, você cria uma comunidade engajada em torno da sua marca.",
+      "3. Estabelecimento de Autoridade\nProduzir conteúdo de alta qualidade demonstra seu conhecimento e expertise em sua área de atuação, ajudando a estabelecer sua empresa como uma autoridade no assunto. Isso gera confiança e credibilidade entre os consumidores, tornando-os mais propensos a escolher sua marca.",
+      "4. Geração de Leads e Conversões\nConteúdo relevante e persuasivo influencia positivamente o processo de tomada de decisão dos clientes, aumentando as taxas de conversão e a geração de leads. Ao resolver os problemas dos seus clientes em potencial por meio do conteúdo, você os prepara para a compra.",
+      "5. Otimização para Mecanismos de Busca (SEO)\nProduzir conteúdo otimizado para SEO é fundamental para melhorar a visibilidade da sua empresa nos resultados de pesquisa. Ao incorporar palavras-chave relevantes e criar conteúdo de alta qualidade, você aumenta suas chances de ser encontrado pelos clientes em potencial.",
+      "Mercado em crescimento para a área de Marketing Digital\nO mercado de produção de conteúdo está em constante evolução, acompanhando as demandas e tendências do público. De acordo com estudos recentes, a procura por profissionais qualificados nessa área tem aumentado exponencialmente nos últimos anos. Empresas de todos os tamanhos estão buscando especialistas em produção de conteúdo para criar materiais que atraiam e retenham a atenção de seu público-alvo.\n\nNo universo dinâmico do marketing digital, a produção de conteúdo é um dos pilares essenciais que impulsionam o crescimento e o sucesso das empresas. Esteja você gerenciando uma startup em ascensão ou liderando uma corporação estabelecida, a capacidade de criar e distribuir conteúdo relevante e envolvente se tornou uma necessidade premente para alcançar e cativar o público-alvo em um mercado cada vez mais competitivo.",
+      "Tendências Emergentes e Demanda Crescente\nO mercado de produção de conteúdo está em constante evolução, adaptando-se às demandas e tendências em constante mudança do público digital. Estudos recentes revelam uma crescente demanda por profissionais qualificados nessa área, refletindo a importância cada vez maior que as empresas atribuem à criação de materiais que não apenas capturem, mas também mantenham a atenção do seu público.\n\nÀ medida que a competição se intensifica e as expectativas dos consumidores se elevam, as empresas de todos os portes estão buscando especialistas em produção de conteúdo. Desde pequenas startups até grandes corporações, a necessidade de contar com talentos capazes de criar conteúdo impactante e eficaz tornou-se uma prioridade estratégica para permanecer relevante e competitivo em um mercado saturado.",
+      "Impacto em Diversos Segmentos\nA produção de conteúdo não se limita a um único setor. Ela desempenha um papel fundamental em uma variedade de indústrias, desde o comércio eletrônico até a saúde, passando pela tecnologia e educação. Blogs, vídeos, podcasts, mídias sociais e outros formatos de conteúdo são utilizados para informar, entreter e influenciar as decisões dos consumidores em todas as etapas do ciclo de compra.",
+      "A importância da Especialização\nDiante desse cenário promissor, investir na especialização em produção de conteúdo é uma estratégia inteligente para quem busca se destacar no mercado digital. A Berlim Digital oferece uma ampla gama de cursos online voltados para essa área, com conteúdos atualizados e ministrados por profissionais renomados. Seja você um iniciante buscando aprender as bases ou um profissional em busca de aprimoramento, nossos cursos são projetados para atender às suas necessidades e alavancar sua carreira na produção de conteúdo.",
+      "Principais habilidades que um especialista em produção de conteúdo deve ter:\n1. Boa habilidade de escrita\n2. Conhecimento em SEO (Search Engine Optimization)\n3. Capacidade de pesquisa para encontrar tendências\n4. Criatividade para gerar insights a partir de conteúdo\n5. Familiaridade com as últimas tendências e ferramentas de marketing digital\n6. Conhecimento em métricas e monitoramento nas redes sociais\n\nInvestir na especialização em produção de conteúdo é essencial para se destacar neste mercado competitivo.",
+      "Vamos começar a transformar sua jornada profissional?\nAproveite a oportunidade de se tornar um especialista em produção de conteúdo com os cursos oferecidos pela escola que mais capacita Norte e Nordeste. Nossos programas de ensino são reconhecidos pela qualidade e pela excelência, preparando você para os desafios do mercado atual.\n\nAcompanhe todas as tendências e Insigths: https://www.instagram.com/berlimdigital/"
+    ],
+    faqs: []
   }
 ];
