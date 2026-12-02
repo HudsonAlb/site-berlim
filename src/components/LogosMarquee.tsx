@@ -14,6 +14,8 @@ import serEducacionalLogo from '../assets/ser educacional.svg';
 import govPeLogo from '../assets/Gov pe p.png';
 import prefRecifeLogo from '../assets/prefeitura do recife p.png';
 import coquetelLogo from '../assets/logoscarrousel/coquetel.svg';
+import laponLogo from '../assets/logoscarrousel/lapon.png';
+import recnplayLogo from '../assets/logoscarrousel/recnplay.png';
 
 interface Partner {
   name: string;
@@ -27,6 +29,18 @@ const partners: Partner[] = [
     name: 'Coquetel Molotov',
     renderLogo: () => (
       <img src={coquetelLogo} alt="Coquetel Molotov" className={imgClass} />
+    )
+  },
+  {
+    name: "Rec'n'Play",
+    renderLogo: () => (
+      <img src={recnplayLogo} alt="Rec'n'Play 2026" className={imgClass} />
+    )
+  },
+  {
+    name: 'Lapon',
+    renderLogo: () => (
+      <img src={laponLogo} alt="Lapon Indústria Farmacêutica" className={imgClass} />
     )
   },
   {
